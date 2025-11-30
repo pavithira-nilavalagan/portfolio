@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Portfolio - Pavithira Nilavalagan</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="assets/profile.png">
+
+
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader" aria-hidden="true">
+  <div class="dots" role="status" aria-label="Loading">
+    <div class="dot" style="background:var(--accent)"></div>
+    <div class="dot" style="background:var(--accent)"></div>
+    <div class="dot" style="background:var(--accent)"></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="container" role="navigation" aria-label="Primary">
+  <div class="brand">Pavithira Nilavalagan</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li>
+      <!-- Theme toggle (small moon/sun icon) -->
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle dark / light">
+        <!-- Sun / Moon SVG; will rotate on toggle -->
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <!-- default: moon icon (dark mode) -->
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+        </svg>
+      </button>
+    </li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero" aria-labelledby="main-heading">
+  <div class="hero-inner container">
+    <div class="hero-text">
+      <div class="typewriter" id="typewriter">
+        <!-- typing text will be injected by JS -->
+        Hello, I'm <span class="highlight">Pavithira</span><span class="caret" id="caret"></span>
+      </div>
+      <p class="hero-sub" style="text-align: justify;width: 70%;line-height: 30px;font-size: 15px;">A passionate Web Developer build modern, responsive and beautiful web applications with clean code and great UX and dedicated to crafting engaging and efficient digital solutions.</p>
+
+      <div class="social-icons" style="padding-top: 20px;">
+        <a href="https://www.linkedin.com/in/pavithiranilavalagan" target="_blank" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/pavithira-nilavalagan" target="_blank" class="github"><i class="fab fa-github"></i></a>
+        <a href="mailto:pavithiranilavalagan@gmail.com" class="email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+918870620676" class="phone"><i class="fas fa-phone"></i></a>
+      </div>
+
+      <div class="hero-cta">
+        <button class="btn" onclick="location.href='#projects'">View My Work</button>
+        <a class="btn secondary" href="#about">About Me</a>
+      </div>
+    </div>
+
+    <div class="profile-img" aria-hidden="true">
+      <img src="assets/profile.jpg" alt="Profile illustration">
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 style="text-align: center;color: var(--accent);">About Me</h2>
+  <div style="max-width: 1000px; margin: auto; padding-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px; justify-content: center;">
+    <img src="assets/profile.jpg" alt="Profile Image" class="profile-img" style="width: 250px; border-radius: 20px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);" />
+
+    <div style="flex: 1; min-width: 260px;">
+      <p style="font-size: 1.1rem; margin-bottom: 20px; line-height: 1.6; color: var(--text); text-align: justify;">
+        <strong>Hello! I'm Pavithira Nilavalagan,</strong> a passionate and creative Web Developer dedicated to crafting engaging and efficient digital solutions. I blend technical skills with creative thinking to solve real-world problems.
+      </p>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 1rem; color: var(--text);">
+        <div><i class="fas fa-user" style="color:#B8860B; margin-right: 10px;line-height: 40px;"></i><strong>Name</strong><br>Pavithira Nilavalagan</div>
+        <div><i class="fas fa-birthday-cake" style="color:#E91E63; margin-right: 10px;line-height: 40px;"></i><strong>DOB</strong><br>11-05-2003</div>
+        <div><i class="fas fa-map-marker-alt" style="color:#f44336; margin-right: 10px;line-height: 40px;"></i><strong >Address</strong><br>Karaikal</div>
+        <div><i class="fas fa-envelope" style="color:#2196f3; margin-right: 10px;line-height: 40px;"></i><strong>Email</strong><br><a href="mailto:pavithiranilavalagan@gmail.com" style="color: #2196f3;text-decoration: none;">pavithiranilavalagan@gmail.com</a></div>
+        <div><i class="fas fa-phone" style="color:#4caf50; margin-right: 10px;line-height: 40px;"></i><strong>Phone</strong><br><a href="tel:+918870620676" style="color: #4caf50; text-decoration: none;">+91 8870620676</a></div>
+        <div><i class="fas fa-graduation-cap" style="color:#6a11cb; margin-right: 10px;line-height: 40px;"></i><strong>Education</strong><br>Master in Computer Application</div>
+        <div><i class="fas fa-language" style="color:#ff9800; margin-right: 10px;line-height: 40px;"></i><strong>Languages</strong><br>Tamil and English</div>
+        <div><i class="fas fa-bullseye" style="color:#9c27b0; margin-right: 10px;line-height: 40px;"></i><strong>Mission</strong><br>Build efficient and impactful tech solutions</div>
+        <div><i class="fas fa-eye" style="color:#3f51b5; margin-right: 10px;line-height: 40px;"></i><strong>Vision</strong><br>Empowering users through innovation</div>
+        <div>
+          <i class="fas fa-heart" style="color:#e91e63; margin-right: 10px;line-height: 40px;"></i><strong>Hobbies</strong><br>
+          <span title="Music"><i class="fas fa-music" style="color:#e91e63; margin-right:8px;"></i></span>
+          <span title="Movies"><i class="fas fa-film" style="color:#3f51b5; margin-right:8px;"></i></span>
+          <span title="Travel"><i class="fas fa-plane" style="color:#009688; margin-right:8px;"></i></span>
+          <span title="Cooking"><i class="fas fa-utensils" style="color:#6d1b7b;"></i></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+  <section id="skills">
+    <h2 style="text-align: center;color: var(--accent);">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-icon html"><i class="fab fa-html5" title="HTML5"></i></div>
+      <div class="skill-icon css"><i class="fab fa-css3-alt" title="CSS3"></i></div>
+      <div class="skill-icon js"><i class="fab fa-js" title="JavaScript"></i></div>
+      <div class="skill-icon react"><i class="fab fa-react" title="React"></i></div>
+      <div class="skill-icon java"><i class="fab fa-java" title="Java"></i></div>
+      <div class="skill-icon python"><i class="fab fa-python" title="Python"></i></div>
+      <div class="skill-icon sql"><i class="fas fa-database" title="MySQL / SQL"></i></div>
+      <div class="skill-icon mongo"><i class="fas fa-leaf" title="MongoDB"></i></div>
+      <div class="skill-icon git"><i class="fab fa-git-alt" title="Git"></i></div>
+      <div class="skill-icon github"><i class="fab fa-github" title="GitHub"></i></div>
+      <div class="skill-icon figma"><i class="fab fa-figma" title="Figma"></i></div>
+    </div>
+  </section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="padding: 60px 20px;">
+  <h2 style="text-align: center; color: var(--accent); margin-bottom: 40px;">Professional Experience</h2>
+
+  <div style="max-width: 900px; margin: auto; display: flex; flex-direction: column; gap: 30px;">
+
+    <!-- Internship 1 -->
+    <div style="background: var(--shadow); padding: 25px; border-radius: 15px; box-shadow: 0 6px 16px rgba(0,0,0,0.2);">
+      <h3 style="color: var(--accent); margin-bottom: 10px;">Project Intern </h3>
+      <p style="margin: 5px 0; font-weight: 600; color: var(--text);">Periyar Maniammai Institute of Science and Technology - Thanjavur</p>
+      <p style="margin: 5px 0; color: var(--text);">December 2024 - May 2025</p>
+
+      <ul style="margin-top: 15px; line-height: 1.7; color: var(--text); padding-left: 20px;">
+        <li>SonarFusionNet detects underwater rocks and mines using machine learning algorithms.</li>
+        <li>Combines supervised models and semi-supervised models to learn data.</li>
+        <li>System includes a real time application for route planing and maps.</li>
+        <li>It helps in safe underwater navigation for naval missions and marine research.</li>
+      </ul>
+    </div>
+
+    <!-- Internship 2 (Optional) -->
+    <div style="background: var(--shadow); padding: 25px; border-radius: 15px; box-shadow: 0 6px 16px rgba(0,0,0,0.2);">
+      <h3 style="color: var(--accent); margin-bottom: 10px;">Web Development Intern</h3>
+      <p style="margin: 5px 0; font-weight: 600; color: var(--text);">Prodigy Infotech - Remote</p>
+      <p style="margin: 5px 0; color: var(--text);">1st November - 30th November</p>
+
+      <ul style="margin-top: 15px; line-height: 1.7; color: var(--text); padding-left: 20px;">
+        <li>Interactive coffee shop website with menu, ordering, and table reservations.</li>
+        <li>Interactive stopwatch and lap tracker with charts and progress visualization.</li>
+        <li>Tic-Tac-Toe game where you can play against a bot or friends and with levels.</li>
+        <li>Weather app that provides real-time forecasts, maps and temperature trends.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="container">
+  <h2 style="text-align: center;color: var(--accent);padding-bottom: 20px;">Projects</h2>
+  <div class="projects-grid">
+    <!-- Coffee House -->
+    <a href="https://pavithira-nilavalagan.github.io/coffee_house/" target="_blank" class="project-link">
+      <article class="project" aria-labelledby="p1">
+        <img src="assets/coffee_house.png" alt="Coffee House">
+        <div class="pbody">
+          <h3 id="p1" style="text-align: center;color: var(--accent);padding-bottom: 20px;">Coffee House</h3>
+          <p style="text-align: center;font-weight: bold;">Interactive coffee shop website with menu, ordering, and table reservations.</p>
+        </div>
+      </article>
+    </a>
+
+    <!-- Trackify -->
+    <a href="https://pavithira-nilavalagan.github.io/trackify/" target="_blank" class="project-link">
+      <article class="project" aria-labelledby="p2">
+        <img src="assets/trackify.png" alt="Trackify">
+        <div class="pbody">
+          <h3 id="p2" style="text-align: center;color: var(--accent);padding-bottom: 20px;">Trackify</h3>
+          <p style="text-align: center;font-weight: bold;">Interactive stopwatch and lap tracker with charts and progress visualization.</p>
+        </div>
+      </article>
+    </a>
+
+    <!-- X-O Arena -->
+    <a href="https://pavithira-nilavalagan.github.io/x-o-arena/" target="_blank" class="project-link">
+      <article class="project" aria-labelledby="p3">
+        <img src="assets/x-o_arena.png" alt="X-O Arena">
+        <div class="pbody">
+          <h3 id="p3" style="text-align: center;color: var(--accent);padding-bottom: 20px;">X-O Arena</h3>
+          <p style="text-align: center;font-weight: bold;">Tic-Tac-Toe game where you can play against a bot or friends and with levels.</p>
+        </div>
+      </article>
+    </a>
+
+    <!-- Weather -->
+    <a href="https://pavithira-nilavalagan.github.io/skyra/" target="_blank" class="project-link">
+      <article class="project" aria-labelledby="p4">
+        <img src="assets/skyra.png" alt="Weather">
+        <div class="pbody">
+          <h3 id="p4" style="text-align: center;color: var(--accent);padding-bottom: 20px;">Skyra</h3>
+          <p style="text-align: center;font-weight: bold;">Weather app that provides real-time forecasts, maps and temperature trends.</p>
+        </div>
+      </article>
+    </a>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 style="text-align: center; color: var(--accent); padding-bottom: 40px;">Connect With Me</h2>
+
+  <div class="icon-slider" style="position: relative; width: 250px; margin: auto; text-align: center;">
+    
+    <!-- Left arrow -->
+    <button id="prevIcon" style="position: absolute; left: -60px; top: 50%; transform: translateY(-50%); font-size: 3rem; background:none; border:none; cursor:pointer; color: var(--accent);">&#8592;</button>
+
+    <!-- Icon container -->
+    <div id="iconContainer" style="font-size: 8rem; height: 120px; display: flex; align-items: center; justify-content: center;">
+      <a href="https://www.linkedin.com/in/pavithiranilavalagan" target="_blank" style="color:#0e76a8;"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <!-- Right arrow -->
+    <button id="nextIcon" style="position: absolute; right: -60px; top: 50%; transform: translateY(-50%); font-size: 3rem; background:none; border:none; cursor:pointer; color: var(--accent);">&#8594;</button>
+  </div>
+</section>
+
+
+<footer style="background:var(--shadow); color: var(--text); padding:40px 20px; text-align:center; font-family: 'Poppins', sans-serif;">
+  <h4 style="margin-bottom:20px;">Inspiring, Innovating & Empowering through <span style="color:var(--accent);">Code</span> & <span style="color:var(--accent);">AI</span></h4>
+  
+
+  <div style="margin-bottom: 20px; font-size:16px;">
+    <p><a href="#" id="backToTop" style="color:var(--accent); text-decoration:none; margin:0 10px;">Back to Top</a> | 
+       <a href="mailto:pavithiranilavalagan@gmail.com" style="color:var(--accent); text-decoration:none; margin:0 10px;">Say Hello</a> | 
+       <a href="assets/resume.pdf" download style="color:var(--accent); text-decoration:none; margin:0 10px;">Download Resume</a>
+    </p>
+  </div>
+
+  <p style="margin-bottom: 10px;">Made with <span>❤️ </span>and <span style="color: var(--accent);"><></span> by Pavithira Nilavalagan</p>
+  <p style="margin-bottom: 0;">© <span id="year"></span> Pavithira Nilavalagan | Built with HTML & CSS</p>
+</footer>
+
+<!-- JS: Preloader, Typing, Theme Toggle -->
+<script src="script.js"></script>
+</body>
+</html>
