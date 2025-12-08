@@ -128,7 +128,7 @@
   });
 
     const icons = [
-    { link: "https://www.linkedin.com/in/pavithira-nilavalagan", color: "#0e76a8", icon: "fab fa-linkedin-in" },
+    { link: "https://www.linkedin.com/in/pavithiranilavalagan", color: "#0e76a8", icon: "fab fa-linkedin-in" },
     { link: "https://github.com/pavithira-nilavalagan", color: "#333", icon: "fab fa-github" },
     { link: "mailto:pavithiranilavalagan@gmail.com", color: "#ff5722", icon: "fas fa-envelope" },
     { link: "tel:+918870620676", color: "#4caf50", icon: "fas fa-phone" }
@@ -151,5 +151,6 @@
     currentIndex = (currentIndex + 1) % icons.length;
     showIcon(currentIndex);
   });
+
 
   showIcon(currentIndex);
